@@ -188,6 +188,9 @@ def cli(regen):
         add_dependency("sqlalchemy", data, new_data)
         add_dependency("paho-mqtt", data, new_data)
         add_dependency("numpy", data, new_data)
+        # Core pins habluetooth only in package_constraints.txt, which pip does not
+        # apply to this package, so pin it here to match the generated conftest.
+        add_dependency("habluetooth", data, new_data)
 
         removed_data.insert(0, added_text)
 

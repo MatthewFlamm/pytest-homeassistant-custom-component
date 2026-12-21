@@ -44,3 +44,4 @@ paho-mqtt==2.1.0
 
 numpy==2.3.2
 
+habluetooth==7.1.2
